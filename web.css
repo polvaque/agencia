@@ -178,3 +178,5 @@ details p{color:var(--gris);padding:0 44px 22px 2px}
  .centrat .escena{height:330px;margin-inline:calc(-1*var(--dins) + 6px)}.node{font-size:12px;padding:5px 9px}
  .aprova{padding:20px 16px}.sobre{padding:14px 12px}.seguent{flex-wrap:wrap}.seguent>span:last-child{margin-left:0}
 }
+@media (max-width:350px){.cap .ample,.cap.baixa .ample{gap:8px;padding:0 6px 0 12px}.cap .petit{padding:0 10px;font-size:13px}.cap .nom{font-size:15px}}
+@media (max-width:310px){.cap .petit{display:none}.obre{margin-left:auto}}
